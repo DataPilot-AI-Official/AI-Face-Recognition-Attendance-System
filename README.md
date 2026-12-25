@@ -2,9 +2,9 @@
 
 <p align="center">
 
-  **Intelligent Employee Attendance Management Using Artificial Intelligence**
+**Intelligent Employee Attendance Management Using Artificial Intelligence**
 
-  Built with Python, OpenCV, YuNet, SFace and Streamlit.
+Built with Python, OpenCV, YuNet, SFace and Streamlit.
 
 </p>
 
@@ -88,15 +88,70 @@ AI_Face_Recognition_Attendance/
 │   └── face_recognition_sface.onnx
 │
 ├── screenshots/
-│   └── dashboard.png
+│   ├── dashboard.png
+│   └── architecture.png
 │
-├── src/
-│   ├── face_engine.py
-│   ├── employee_registry.py
-│   ├── attendance_manager.py
-│   ├── attendance_system.py
-│   ├── attendance.py
+└── src/
+    ├── face_engine.py
+    ├── employee_registry.py
+    ├── attendance_manager.py
+    ├── attendance_system.py
+    ├── attendance.py
+    └── face_recognition.py
+```
+
 ## System Architecture
 
 The following diagram illustrates the architecture and workflow of the AI Face Recognition Attendance System.
+
 ![System Architecture](screenshots/architecture.png)
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/gayathpathirana/AI-Face-Recognition-Attendance-System.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd AI-Face-Recognition-Attendance-System
+```
+
+### 3. Create a virtual environment
+
+```bash
+python3 -m venv venv
+```
+
+### 4. Activate the virtual environment
+
+```bash
+source venv/bin/activate
+```
+
+### 5. Install dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 6. Run the application
+
+```bash
+streamlit run app.py
+```
+
+Open the local URL displayed in the terminal.
+
+## Database
+
+The application uses SQLite to store employee information, facial feature data and attendance records.
+
+The database is maintained locally and is excluded from the public GitHub repository to protect employee information.
+
+## Testing
+
+Initial testing was performed using registered and un
