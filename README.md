@@ -99,5 +99,4 @@ AI_Face_Recognition_Attendance/
 ## System Architecture
 
 The following diagram illustrates the architecture and workflow of the AI Face Recognition Attendance System.
-
 ![System Architecture](screenshots/architecture.png)
