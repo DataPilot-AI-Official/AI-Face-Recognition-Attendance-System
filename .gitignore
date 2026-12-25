@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Personal employee database
+attendance/*.db
+attendance/*.db-journal
+
+# Personal photographs
+*.jpg
+*.jpeg
+*.png
+
+# Environment secrets
+.env
+.env.*
+
+# Development tools
+.agents/
+.vscode/
+.idea/
+
+# macOS files
+.DS_Store
